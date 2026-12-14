@@ -3,33 +3,73 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Afsaneh Samet</title>
-  <meta name="description" content="Afsaneh Samet — Product">
-  <meta property="og:title" content="Afsaneh Samet">
-  <meta property="og:description" content="Product">
+  <title>Afsaneh (Afsa) Samet-Tehrani — Product Management Portfolio</title>
+  <meta name="description" content="Afsaneh (Afsa) Samet-Tehrani — I build intuitive products that make life easier.">
+  <meta property="og:title" content="Afsaneh (Afsa) Samet-Tehrani">
+  <meta property="og:description" content="Product Management Portfolio">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://asamet.co/">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
-  <style>
-    html, body { margin: 0; background: #fff; color: #000; }
-    body {
-      font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", Helvetica, Arial, sans-serif;
-      font-size: 22px;
-      line-height: 1.5;
-      padding: 60px 58px;
-    }
-    p { margin: 0; }
-    .contact { margin-top: 1.5em; }
-    a { color: inherit; text-decoration: none; }
-    a:hover { text-decoration: underline; }
-    @media (max-width: 600px) {
-      body { font-size: 18px; padding: 40px 24px; }
-    }
-  </style>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600&display=swap">
+  <link rel="stylesheet" href="portfolio.css">
 </head>
 <body>
-  <p>Afsaneh Samet</p>
-  <p>Product</p>
-  <p class="contact">Contact: <a href="mailto:afsanehsamet2@gmail.com">afsanehsamet2@gmail.com</a></p>
+  <header class="site-header">
+    <a class="logo" href="./">Portfolio</a>
+    <nav class="nav">
+      <a href="./" aria-current="page">Home</a>
+      <a href="about.html">About</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <p class="hero-name">Afsaneh (Afsa) Samet-Tehrani</p>
+      <p class="hero-sub">Product Management Portfolio</p>
+      <h1 class="hero-title">I build intuitive products that make life easier.</h1>
+    </section>
+
+    <section class="projects">
+      <article class="card">
+        <p class="card-tag">#Startup</p>
+        <h2 class="card-title">All-in-one newsletter platform</h2>
+        <p class="card-role">Product Lead</p>
+        <p class="card-desc">Bulletin’s mission is to make newsletter creation and collaboration effortless through an intuitive email platform that enables seamless newsletter launches. As Co-Founder and Product Manager, I led the product from inception to launch, achieving product-market fit and driving monetization.</p>
+        <a class="card-more" href="bulletin.html">read more</a>
+      </article>
+
+      <article class="card">
+        <p class="card-tag">#Consulting</p>
+        <h2 class="card-title">Lifescience Ecommerce</h2>
+        <p class="card-role">Product Consultant</p>
+        <p class="card-desc">Nerdery is a digital product consultancy. As a Product Consultant, I have guided a client through a comprehensive product transformation, from strategic roadmap development to granular user story creation, with a focus on achieving defined metrics, that resulted in streamlined development and measurable business outcomes.</p>
+        <a class="card-more" href="lifescience.html">read more</a>
+      </article>
+
+      <article class="card">
+        <p class="card-tag">#Transformation</p>
+        <h2 class="card-title">Fintech SaaS</h2>
+        <p class="card-role">Product Manager</p>
+        <p class="card-desc">WEX is the global commerce platform for b2b payments. As a Platform Product Manager, I orchestrated the launch and adoption of enterprise FinOps platforms, resulting in end-to-end process automation, streamlining business operations, and contributing to the company's digital transformation.</p>
+        <a class="card-more" href="fintech.html">read more</a>
+      </article>
+
+      <article class="card">
+        <p class="card-tag">#Startup</p>
+        <h2 class="card-title">B2C marketplace</h2>
+        <p class="card-role">Business Analyst</p>
+        <p class="card-desc">Helpling is Europe's leading marketplace connecting customers with local household service providers. I developed new market opportunities for the UK and IE, ideating and launching GMT strategies to increase market share in emerging locations, resulting in pivots in market that enable sustainable growth for the business.</p>
+        <a class="card-more" href="marketplace.html">read more</a>
+      </article>
+    </section>
+
+    <section class="background">
+      <h2 class="section-title">My background</h2>
+      <p>Over 6 years of experience building and scaling products across multiple different consumer verticals, including communication, eCommerce, fintech and marketplace.</p>
+      <a class="text-link" href="about.html">learn more</a>
+    </section>
+  </main>
 </body>
 </html>
