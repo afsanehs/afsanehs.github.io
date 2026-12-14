@@ -124,15 +124,46 @@ a { color: inherit; text-decoration: none; }
 .text-link { color: var(--ink); font-size: 16px; }
 
 /* ---------- about ---------- */
-.about { padding: 96px 0 120px; }
-.about p {
-  margin: 0 0 16px;
-  max-width: 760px;
-  font-size: 20px;
-  font-weight: 300;
-  line-height: 1.5;
+.about { padding: 96px 24px 120px; }
+.about-name {
+  margin: 0 0 14px;
+  color: var(--ink);
+  font-size: 46px;
+  font-weight: 400;
 }
-.about a { color: var(--accent); }
+.about-role {
+  margin: 0 0 30px;
+  color: #777;
+  font-size: 20px;
+  letter-spacing: 0.06em;
+}
+.about-intro p:not(.about-role) {
+  margin: 0 0 32px;
+  max-width: 640px;
+  font-size: 19px;
+  line-height: 1.75;
+}
+.skills { padding-top: 100px; }
+.skills-title {
+  margin: 0 0 30px;
+  color: var(--accent);
+  font-size: 56px;
+  font-weight: 400;
+}
+.skills h3 {
+  margin: 0 0 28px;
+  color: var(--ink);
+  font-size: 36px;
+  font-weight: 400;
+}
+.skills ul {
+  margin: 0 0 64px;
+  padding-left: 46px;
+  color: var(--ink);
+  font-size: 19px;
+  line-height: 1.75;
+}
+.skills li { margin-bottom: 10px; }
 
 /* ---------- small screens ---------- */
 @media (max-width: 700px) {
@@ -142,7 +173,13 @@ a { color: inherit; text-decoration: none; }
   .hero-name { font-size: 20px; }
   .card { padding: 26px 22px 22px; }
   .card-title { font-size: 22px; margin-bottom: 32px; }
-  .card-desc, .background p, .about p { font-size: 17px; }
+  .card-desc, .background p, .about-intro p:not(.about-role), .skills ul { font-size: 17px; }
+  .about { padding: 48px 20px 80px; }
+  .about-name { font-size: 34px; }
+  .skills { padding-top: 56px; }
+  .skills-title { font-size: 42px; }
+  .skills h3 { font-size: 28px; }
+  .skills ul { padding-left: 22px; }
   .section-title { font-size: 32px; }
   .projects { grid-template-columns: 1fr; gap: 20px; margin: 0; }
 }
